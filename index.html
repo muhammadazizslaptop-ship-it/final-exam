@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OLIS — Технологии и оборудование</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&family=Inter:wght@400;600&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <!-- Тонкая верхняя полоса со ссылками -->
+        <div class="topbar">
+            <div class="container">
+                <ul class="top-links">
+                    <li><a href="#">О компании</a></li>
+                    <li><a href="#">Объекты</a></li>
+                    <li><a href="#">Пресс-центр</a></li>
+                    <li><a href="#">Вакансии</a></li>
+                    <li><a href="#">Контакты</a></li>
+                </ul>
+                <div class="top-right">
+                    <a class="search" href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+                    <button class="lang" type="button">RU <i class="fa-solid fa-chevron-down"></i></button>
+                    <a class="phone" href="tel:+380678228598"><i class="fa-solid fa-phone"></i> +38 (067)
+                        822-85-98</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Основная линия: логотип, нав и бургер -->
+        <div class="navrow container">
+            <a class="logo" href="#"><img src="./img/Слой 0 1.svg" alt="OLIS"></a>
+
+            <nav class="main-nav" id="mainNav">
+                <ul>
+                    <li><a href="#">Комплексные решения</a></li>
+                    <li><a href="#">Наше оборудование</a></li>
+                    <li><a href="#">Оценка лаборатории</a></li>
+                    <li><a href="#">Услуги компании</a></li>
+                </ul>
+            </nav>
+
+            <button class="burger" id="burger" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <!-- Мобильный выезжающий сайд-меню (≤300px) -->
+        <aside class="drawer" id="drawer">
+            <div class="drawer__head">
+                <img src="./img/Слой 0 1.svg" alt="OLIS">
+                <button class="drawer__close" id="drawerClose" aria-label="Закрыть">×</button>
+            </div>
+
+            <ul class="drawer__list drawer__main">
+                <li><a href="#">Комплексные решения</a></li>
+                <li><a href="#">Наше оборудование</a></li>
+                <li><a href="#">Оценка лаборатории</a></li>
+                <li><a href="#">Услуги компании</a></li>
+            </ul>
+
+            <ul class="drawer__list drawer__top">
+                <li><a href="#">О компании</a></li>
+                <li><a href="#">Объекты</a></li>
+                <li><a href="#">Пресс-центр</a></li>
+                <li><a href="#">Вакансии</a></li>
+                <li><a href="#">Контакты</a></li>
+            </ul>
+
+            <div class="drawer__contact">
+                <a class="phone" href="tel:+380678228598"><i class="fa-solid fa-phone"></i> +38 (067) 822-85-98</a>
+                <button class="lang" type="button">RU <i class="fa-solid fa-chevron-down"></i></button>
+            </div>
+        </aside>
+        <div class="backdrop" id="backdrop"></div>
+    </header>
+
+    <main>
+        <!-- HERO -->
+        <section class="hero">
+            <!-- вертикальная плашка слева -->
+            <a href="#" class="hero__tab" aria-label="Сервис"><img src="./img/Group 63.svg"  alt=""> <img src="./img/Rectangle 30.svg" alt="">Соцсети
+
+            </a>
+
+            <img class="hero__bg" src="./img/Mask Group (1).svg" alt="Здание OLIS">
+
+            <div class="container hero__container">
+                <div class="hero__card">
+                    <h1>
+                        <span class="accent">ТЕХНОЛОГИИ<br>
+                        И ОБОРУДОВАНИЕ</span>
+                    </h1>
+                    <img src="./img/Line 10.svg" alt="">
+                    <p class="hero__subtitle">
+                        для очистки, переработки и контроля качества зерна
+                    </p>
+
+
+
+                    <a href="#" class="btn btn--primary">Оставить заявку</a>
+
+                    <!-- декоративные квадратики, как на макете -->
+                    <span class="sq sq--1"></span>
+                    <span class="sq sq--2"></span>
+                    <span class="sq sq--3"></span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Боковое меню для ≤300px
+        const burger = document.getElementById('burger');
+        const drawer = document.getElementById('drawer');
+        const closeBtn = document.getElementById('drawerClose');
+        const backdrop = document.getElementById('backdrop');
+
+        function openDrawer() { drawer.classList.add('open'); backdrop.classList.add('show'); }
+        function closeDrawer() { drawer.classList.remove('open'); backdrop.classList.remove('show'); }
+
+        burger.addEventListener('click', openDrawer);
+        closeBtn.addEventListener('click', closeDrawer);
+        backdrop.addEventListener('click', closeDrawer);
+    </script>
+    <section class="equipment">
+  <div class="container">
+    <h3 class="section-title">Наше обарудование</h3>
+    <div class="equipment__grid">
+
+      <!-- 1 -->
+      <div class="equipment__card" style="background-image: url('/img/backfon3.png');">
+        <div class="equipment__image">
+          <img src="./img/0_9 1.png" alt="Зерноочистительное оборудование">
+        </div>
+        <div class="equipment__text">
+          <img src="./img/flask 1.svg" alt="Иконка">
+          <h3>Зерноочистительное оборудование</h3>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="equipment__card" style="background-image: url('/img/Group\ 320.svg');">
+        <div class="equipment__image">
+          <img src="./img/ОМП-1 1.png" alt="Оборудование для производства круп">
+        </div>
+        <div class="equipment__text">
+          <img src="./img/flask 2.svg" alt="Иконка">
+          <h3>Оборудование для производства круп</h3>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="equipment__card" style="background-image: url('/img/Mask\ Group\ \(1\).png');">
+        <div class="equipment__image">
+          <img src="./img/Слой 0 1.png" alt="Лабораторное оборудование">
+        </div>
+        <div class="equipment__text">
+          <img src="./img/flask 3.svg" alt="Иконка">
+          <h3>Лабораторное оборудование</h3>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="equipment__card" style="background-image: url('/img/Mask\ Group\ \(2\).svg');">
+        <div class="equipment__image">
+          <img src="./img/ВСМ-1000 1.svg" alt="Оборудование для производства муки">
+        </div>
+        <div class="equipment__text">
+          <img src="./img/flask 4.svg" alt="Иконка">
+          <h3>Оборудование для производства муки</h3>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="equipment__card" style="background-image: url('/img/Mask\ Group\ \(2\).svg');">
+        <div class="equipment__image">
+          <img src="./img/НЗ 1.svg" alt="Транспортное и аспирационное оборудование">
+        </div>
+        <div class="equipment__text">
+          <img src="./img/flask 5.png" alt="Иконка">
+          <h3>Транспортное и аспирационное оборудование</h3>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="equipment__card" style="background-image: url('/img/Group\ 110.svg');">
+        <div class="equipment__image">
+          <img src="./img/Mask Group (3).svg" alt="Смесительное оборудование">
+        </div>
+        <div class="equipment__text">
+          <img src="./img/flask 6.svg" alt="Иконка">
+          <h3>Смесительное оборудование</h3>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+</body>
+
+</html>

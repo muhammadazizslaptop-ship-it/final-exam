@@ -1,0 +1,43 @@
+/* Адаптивы */
+@include max(900px) {
+    .hero .hero__card h1 {
+        font-size: 34px;
+    }
+}
+
+@include max(400px) {
+
+    /* Header: всё уезжает в боковое меню */
+    .site-header {
+        .topbar {
+            display: none;
+        }
+
+        .navrow {
+            min-height: 58px;
+
+            .main-nav {
+                display: none;
+            }
+
+            .burger {
+                display: inline-block;
+            }
+
+            .logo img {
+                height: 36px;
+            }
+        }
+
+        .drawer {
+            display: block;
+        }
+
+        // активируем off-canvas
+        .backdrop {
+            display: block;
+        }
+    }
+
+  
+}

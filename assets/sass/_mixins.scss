@@ -1,0 +1,79 @@
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin hide-scrollbar {
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
+
+// медиа-хелпер
+@mixin max($w) {
+    @media (max-width: $w) {
+        @content;
+    }
+}
+
+//  Container
+@mixin container {
+    max-width: $max-width;
+    margin: 0 auto;
+    padding: 0 $container-padding;
+}
+
+// Flex
+@mixin flex($justify: flex-start, $align: stretch, $direction: row, $wrap: nowrap) {
+    display: flex;
+    justify-content: $justify;
+    align-items: $align;
+    flex-direction: $direction;
+    flex-wrap: $wrap;
+}
+
+//  Grid
+@mixin grid($columns, $gap: 20px) {
+    display: grid;
+    grid-template-columns: repeat($columns, 1fr);
+    gap: $gap;
+}
+
+//  Responsive
+@mixin responsive($breakpoint) {
+    @if $breakpoint ==tablet {
+        @media (max-width: $tablet) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==mobile {
+        @media (max-width: $mobile) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==small-mobile {
+        @media (max-width: $small-mobile) {
+            @content;
+        }
+    }
+}
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin card-bg($img) {
+  background: url(#{$img}) no-repeat center/cover;
+}
+
+@mixin responsive($size) {
+  @media (max-width: $size) {
+    @content;
+  }
+}

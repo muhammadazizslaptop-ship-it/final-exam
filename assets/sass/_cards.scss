@@ -1,0 +1,76 @@
+@import 'variables';
+@import 'mixins';
+
+.equipment {
+    padding: 60px 0;
+    font-family: $font-main;
+
+    .section-title {
+        font-family: var(--font-family);
+        font-weight: 700;
+        font-size: 50px;
+        line-height: 138%;
+        text-transform: uppercase;
+        color: #000;
+        font-weight: 300;
+    }
+
+    .cards-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
+
+    .card {
+        position: relative;
+        height: $card-height;
+        border-radius: $card-radius;
+        overflow: hidden;
+        @include flex-center;
+
+        .card-label {
+            position: absolute;
+            top: 16px;
+            left: 16px;
+            background: $primary-color;
+            color: $text-color;
+            font-size: 14px;
+            padding: $label-padding;
+
+        }
+
+        .card-img {
+            width: 202px;
+            height: 211px;
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+    }
+
+    /* Backgrounds для каждой карточки */
+    .card-1 {
+        @include card-bg('');
+    }
+
+    .card-2 {
+        @include card-bg('/img');
+    }
+
+    .card-3 {
+        @include card-bg('img/bg3.jpg');
+    }
+
+    .card-4 {
+        @include card-bg('img/bg4.jpg');
+    }
+
+    .card-5 {
+        @include card-bg('img/bg5.jpg');
+    }
+
+    .card-6 {
+        @include card-bg('img/bg6.jpg');
+    }
+}

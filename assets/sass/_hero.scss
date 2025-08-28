@@ -1,0 +1,119 @@
+.hero {
+    position: relative;
+    min-height: 480px;
+    background: $page;
+
+    .hero__bg {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center right;
+        filter: saturate(1.02);
+    }
+
+    .hero__tab {
+        position: absolute;
+        left: 0;
+        top: 140px;
+        writing-mode: vertical-rl;
+        transform: rotate(180deg);
+        background: $page;
+        border: 1px solid $line;
+        padding: 14px 6px;
+        border-radius: 0 10px 10px 0;
+        text-decoration: none;
+        color: $text;
+        font-weight: 700;
+        z-index: 2;
+    }
+
+    .hero__container {
+        position: relative;
+        z-index: 1;
+        padding-top: 36px;
+        padding-bottom: 36px;
+        display: grid;
+    }
+
+    .hero__card {
+        width: min(520px, 90%);
+        background: rgba(255, 255, 255, .92);
+        backdrop-filter: blur(2px);
+        border-radius: 12px;
+        padding: 26px 26px 28px;
+        box-shadow: $shadow-soft;
+        position: relative;
+
+        h1 {
+            margin: 0 0 10px 0;
+            line-height: 1.05;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 800;
+            font-size: 42px;
+            text-transform: uppercase;
+            color: $text;
+
+            .accent {
+                color: $brand;
+            }
+        }
+
+        .hero__subtitle {
+            font-family: var(--font-family);
+            font-weight: 300;
+            font-size: 35px;
+            line-height: 115%;
+            color: #000;
+        }
+
+        .hero__bullets {
+            margin: 0 0 18px 0;
+            padding: 0;
+            list-style: none;
+
+            li {
+                position: relative;
+                padding-left: 20px;
+                margin: 6px 0;
+                color: $text;
+
+                &::before {
+                    content: "";
+                    position: absolute;
+                    left: 0;
+                    top: 7px;
+                    width: 10px;
+                    height: 10px;
+                    background: $brand;
+                    border-radius: 2px;
+                }
+            }
+        }
+
+        .sq {
+            position: absolute;
+            display: block;
+            width: 10px;
+            height: 10px;
+            background: $brand;
+            opacity: .85;
+        }
+
+        .sq--1 {
+            right: 22px;
+            bottom: 22px;
+        }
+
+        .sq--2 {
+            right: 40px;
+            bottom: 40px;
+        }
+
+        .sq--3 {
+            right: 58px;
+            bottom: 22px;
+        }
+    }
+}
